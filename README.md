@@ -1,5 +1,7 @@
 # Sistema de Recomendação — estudo com dados simulados
 
+![CI](https://github.com/Maujor71/sistema-recomendacao/actions/workflows/ci.yml/badge.svg)
+
 Estudo autoral de recomendação com **dados simulados rotulados** e verdade conhecida
 (preferências latentes por segmento plantado). Fundamento: Wang, Pu & Wang,
 *Deep Learning Recommender Systems* (Cambridge, 2025) e Falk, *Practical
@@ -31,3 +33,8 @@ governança, não resolvidos aqui.
 
 ## Como rodar
 `python3 src/modelo.py`
+
+## Licença
+
+Código e texto: licença MIT (ver `LICENSE`). Dado simulado neste repositório, gerado por `src/modelo.py`.
+
